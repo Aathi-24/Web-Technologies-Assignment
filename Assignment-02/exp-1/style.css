@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e9e7ff, #f5edff, #e3f4ff);
+    color: #252447;
+    min-height: 100vh;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(50, 40, 100, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #5941c8;
+}
+
+.logo span {
+    color: #ff6b8a;
+}
+
+.nav-text {
+    color: #625b82;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Main Layout */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Welcome Section */
+.welcome {
+    padding: 35px 10px;
+    position: sticky;
+    top: 25px;
+}
+
+.welcome-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.welcome h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    color: #4733a4;
+    margin-bottom: 15px;
+}
+
+.welcome > p {
+    color: #6e688a;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.features {
+    margin-top: 35px;
+    display: grid;
+    gap: 15px;
+}
+
+.features div {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(50, 40, 100, 0.05);
+    transition: transform 0.25s;
+}
+
+.features div:hover {
+    transform: translateX(8px);
+}
+
+/* Registration Card */
+.form-card {
+    background: white;
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(65, 45, 140, 0.13);
+    animation: appear 0.7s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    font-size: 27px;
+    color: #4733a4;
+    margin-bottom: 8px;
+}
+
+.form-heading p {
+    color: #817b99;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Form Fields */
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group > label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #373354;
+}
+
+.form-group label span {
+    color: #f04470;
+}
+
+input:not([type="checkbox"]):not([type="file"]),
+select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dedbea;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fcfbff;
+    color: #302c48;
+    outline: none;
+    transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+input:focus,
+select:focus {
+    border-color: #7659e8 !important;
+    box-shadow: 0 0 0 3px rgba(118, 89, 232, 0.12);
+}
+
+input::placeholder {
+    color: #aaa5ba;
+}
+
+.error {
+    display: block;
+    color: #dc3156;
+    font-size: 12px;
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+.invalid {
+    border-color: #dc3156 !important;
+    background: #fff8fa !important;
+}
+
+/* File Upload */
+.upload-box {
+    padding: 20px;
+    border: 2px dashed #c8bafc;
+    border-radius: 12px;
+    text-align: center;
+    background: #faf8ff;
+    transition: background 0.25s, border-color 0.25s;
+}
+
+.upload-box:hover {
+    background: #f1edff;
+    border-color: #7659e8;
+}
+
+.upload-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+input[type="file"] {
+    width: 100%;
+    font-size: 12px;
+    color: #625b82;
+}
+
+.upload-box p {
+    font-size: 12px;
+    color: #89839f;
+    margin-top: 10px;
+}
+
+/* Password Strength */
+.strength-track {
+    height: 6px;
+    background: #eeeaf7;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0;
+    background: #e74c6f;
+    transition: width 0.3s, background 0.3s;
+}
+
+#strengthText {
+    display: block;
+    margin-top: 6px;
+    color: #817b99;
+    font-size: 12px;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+.checkbox-group input {
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+    accent-color: #6948d9;
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    font-size: 13px;
+    color: #625b82;
+    line-height: 1.5;
+}
+
+/* Buttons */
+.submit-btn,
+.reset-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #7355e8, #5434bd);
+    color: white;
+    box-shadow: 0 7px 18px rgba(100, 70, 210, 0.22);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(100, 70, 210, 0.3);
+}
+
+.reset-btn {
+    margin-top: 10px;
+    background: #f0edfa;
+    color: #5d49a2;
+}
+
+.reset-btn:hover {
+    background: #e5def9;
+}
+
+button:focus-visible {
+    outline: 3px solid #a99af5;
+    outline-offset: 3px;
+}
+
+/* Status Messages */
+.success-message {
+    background: #e8fff1;
+    border: 1px solid #8cddb0;
+    color: #167744;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.form-footer {
+    text-align: center;
+    color: #918ba4;
+    font-size: 11px;
+    margin-top: 22px;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #77708f;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 25px auto;
+    }
+
+    .welcome {
+        position: static;
+        padding: 15px 5px;
+    }
+
+    .welcome h1 {
+        font-size: 30px;
+    }
+
+    .welcome-icon {
+        font-size: 45px;
+        margin-bottom: 12px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-text {
+        font-size: 11px;
+        text-align: right;
+    }
+
+    .container {
+        width: 92%;
+        margin: 18px auto;
+    }
+
+    .form-card {
+        padding: 20px 17px;
+        border-radius: 16px;
+    }
+
+    .form-heading h2 {
+        font-size: 23px;
+    }
+}

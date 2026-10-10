@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🎓 Edu<span>Portal</span></div>
+        <div class="nav-text">Student Admission 2026</div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div class="welcome-icon">🎓</div>
+            <h1>Begin Your Journey!</h1>
+            <p>Take the first step towards your bright future.</p>
+
+            <div class="features">
+                <div>📚 Quality Education</div>
+                <div>💡 Innovative Learning</div>
+                <div>🚀 Career Opportunities</div>
+            </div>
+        </section>
+
+        <section class="form-card">
+
+            <div class="form-heading">
+                <h2>Student Registration</h2>
+                <p>Fill in your details to apply for admission.</p>
+            </div>
+
+            <div id="successMessage" class="success-message" role="status" aria-live="polite" hidden>
+                🎉 Registration form validated successfully!
+            </div>
+
+            <form id="registrationForm" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Full Name <span>*</span></label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="roll">Roll Number <span>*</span></label>
+                    <input type="text" id="roll" placeholder="e.g., 26CSE101" required>
+                    <small class="error" id="rollError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span>*</span></label>
+                    <input type="email" id="email" placeholder="student@example.com" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course <span>*</span></label>
+                    <select id="course" required>
+                        <option value="">Choose your course</option>
+                        <option value="CSE">Computer Science and Engineering</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="ECE">Electronics and Communication</option>
+                        <option value="EEE">Electrical and Electronics</option>
+                        <option value="MECH">Mechanical Engineering</option>
+                        <option value="CIVIL">Civil Engineering</option>
+                    </select>
+                    <small class="error" id="courseError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Create Password <span>*</span></label>
+                    <input type="password" id="password"
+                           placeholder="Create a strong password"
+                           required>
+                    <div class="strength-track">
+                        <div id="strengthBar"></div>
+                    </div>
+                    <small id="strengthText">Password strength: Not entered</small>
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password <span>*</span></label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Re-enter your password"
+                           required>
+                    <small class="error" id="confirmPasswordError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="document">Upload Student Document <span>*</span></label>
+                    <div class="upload-box">
+                        <div class="upload-icon">📄</div>
+                        <input type="file" id="document"
+                               accept=".pdf,.jpg,.jpeg,.png" required>
+                        <p>PDF, JPG or PNG (Maximum 2 MB)</p>
+                    </div>
+                    <small class="error" id="documentError"></small>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">
+                        I confirm that the information provided is correct.
+                    </label>
+                </div>
+                <small class="error" id="termsError"></small>
+
+                <button type="submit" class="submit-btn">
+                    Submit Application →
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Clear Form
+                </button>
+
+                <p class="form-footer">
+                    🔒 Your information is used for this demonstration only.
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 EduPortal | Student Admission System
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
